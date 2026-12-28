@@ -1,6 +1,6 @@
 export const experience = [
   {
-    company: 'LJ Factory',
+    company: 'LJ Software Factory',
     title: 'Software Engineering Intern',
     mark: 'LJ',
     tools: [],
