@@ -1,0 +1,32 @@
+{
+  "name": "parth-portfolio-react",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node --env-file-if-exists=.env scripts/generate-rss.js",
+    "dev": "vite --configLoader runner",
+    "prebuild": "node --env-file-if-exists=.env scripts/generate-rss.js",
+    "build": "vite build --configLoader runner && node scripts/prerender.js",
+    "preview": "vite preview --configLoader runner",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test:production": "node scripts/smoke-production.js",
+    "test": "node --test scripts/functions.test.js"
+  },
+  "dependencies": {
+    "@mdx-js/react": "^3.1.0",
+    "express": "^5.3.0",
+    "gsap": "^3.15.1",
+    "lucide-react": "^0.525.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.6.2"
+  },
+  "devDependencies": {
+    "@mdx-js/rollup": "^3.1.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "@vitejs/plugin-react": "^4.6.0",
+    "tailwindcss": "^4.1.11",
+    "vite": "^6.3.5"
+  }
+}

@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vercel/
+coverage/
+*.log
+*.tsbuildinfo
+
+# Local environment and personal notes
+.env
+.env.*
+!.env.example
+local-notes/
+output/
+
+# Generated during development and build
+public/rss.xml
+.vite/
+.DS_Store
+Thumbs.db
